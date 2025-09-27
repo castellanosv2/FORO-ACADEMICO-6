@@ -1,0 +1,50 @@
+\documentclass[12pt]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[spanish]{babel}
+\usepackage[a4paper, top=2.4cm, bottom=2.4cm, left=2.4cm, right=2.4cm]{geometry}
+\usepackage{mathptmx}
+
+\begin{document}
+\begin{center}
+    {\title\uppercase\bfseries{Análisis de Rentabilidad, Factibilidad\\ de la Calidad del Proyecto}}\\
+    {\itshape B.I.Castellanos Valle} \\
+    {\itshape 7690-21-10973 universidad Mariano Galvez} \\
+    {\itshape Seminario de Tecnológias de Información} \\
+    {\itshape bcastellanosv2@miumg.edu.gt}\\
+\end{center}
+
+
+\setlength{\parindent}{0pt}
+
+\noindent\textbf{Resumen}\\
+https://github.com/castellanosv2/FORO-ACADEMICO-5.git
+
+\vspace{1em}
+\textbf{Palabras Clave}\\
+ROI,Costo-beneficio,Factibilidad,Como garantiza la calidad de su proyecto
+
+\vspace{1em}
+\noindent\textbf{Desarrollo del tema}\\
+Sabemos que el ROI es como lo que se gana después de invertir en un proyecto. O sea si uno gasta dinero en algo, despues tiene que ver si regresa mas de lo que se puso. Si regresa menos entonces es malo y si regresa más entonces es bueno.
+
+El costo beneficio creo que es parecido pero no es lo mismo. Ahi se mira lo que cuesta hacer el proyecto y lo que se gana. Es como poner en una balanza, de un lado los gastos y del otro los beneficios. Si pesa mas el beneficio entonces conviene hacerlo, pero si no, pues no.
+
+La factivilidad (asi lo escribí porque así lo entiendo) es como si el proyecto se puede hacer o no. Porque hay veces que uno tiene la idea pero no hay dinero, o no hay tecnología, o no se tiene la gente que lo sabe hacer. Entonces aunque el proyecto sea bonito en papel, no se puede.
+
+Y la calidad, pues para mi es que salga bien el trabajo. Que no tenga errores y que la gente quede contenta con lo que se hizo. También se que hay normas ISO pero la verdad no las se bien, solo se que ayuda a que la calidad se mantenga.
+
+
+\vspace{1em}\textbf{Observaciones y Comentario}\\
+Considero que estos puntos son importantes pero la verdad se me hace un poco parecidos. Como que todos tienen que ver con si el proyecto sirve o no. En lo personal creo que lo más importante es que el proyecto si se puede hacer, porque de nada sirve que se gane dinero si no se puede implementar.
+
+
+\end{tabular}\vspace{1em}\textbf{Conclusión}\\\
+En resumen el ROI, costo beneficio, factivilidad y calidad son cosas que ayudan a ver si el proyecto conviene. No tengo mucho conocimiento pero entendi que son como pasos para analizar un proyecto.
+
+
+\vspace{1em}\textbf{bibliografia}\\
+
+
+
+
+\end{document}
